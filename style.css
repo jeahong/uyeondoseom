@@ -1,0 +1,64 @@
+:root{color-scheme:dark;--bg:#0d1922;--ink:#f9f2e8;--muted:#bfced5;--line:#35434a;--amber:#ffc093;--gutter:clamp(1.25rem,5vw,4rem)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 92% 36%,#192832 0%,transparent 55%),var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Malgun Gothic",sans-serif}
+.wrap{width:min(100% - var(--gutter) * 2,75rem);margin-inline:auto}
+.masthead{display:flex;align-items:center;justify-content:space-between;gap:.75rem;min-height:5rem;border-bottom:1px solid var(--line)}
+.brand{display:inline-flex;align-items:center;gap:.55rem;font-weight:760;white-space:nowrap;font-size:1.1rem}
+.badge{font-size:.875rem;color:var(--muted);border:1px solid #56636a;border-radius:99px;padding:.33rem .7rem;white-space:nowrap}
+.hero{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(1.7rem,5vw,4.5rem);align-items:center;padding-block:clamp(2.5rem,7vw,5.5rem) clamp(2.2rem,5vw,4.25rem)}
+.eyebrow{font-size:.9rem;letter-spacing:.075em;color:var(--amber);font-weight:720;margin:0 0 .8rem}
+h1{font-size:clamp(2rem,3.45vw,3.45rem);font-weight:780;letter-spacing:-.055em;line-height:1.22;margin:0;word-break:keep-all}
+.lede{margin:1.15rem 0 1.6rem;font-size:clamp(1rem,1.6vw,1.2rem);line-height:1.7;color:var(--muted);word-break:keep-all;overflow-wrap:anywhere}
+.enter{display:inline-flex;justify-content:center;align-items:center;text-align:center;color:#25170e;background:var(--amber);border-radius:.7rem;min-height:3.3rem;padding:.8rem 1.25rem;font-size:1.05rem;font-weight:780;text-decoration:none;box-shadow:0 .62rem 1.9rem #ff954325}
+.enter:hover{background:#ffcea8}
+.enter:focus-visible{outline:3px solid #fff7d1;outline-offset:4px}
+.access-note{font-size:.9rem;margin:.65rem 0 0;color:var(--muted);line-height:1.5}
+.scene{position:relative;margin:0}
+.scene img{display:block;width:100%;height:auto;border-radius:1rem;box-shadow:0 1.25rem 3.5rem #0006;border:1px solid #62717b55}
+.scene figcaption{position:absolute;right:.65rem;bottom:.55rem;padding:.2rem .5rem;border-radius:.25rem;background:#08141dec;color:#f2e5d7;font-size:.78rem}
+.visit{border-block:1px solid var(--line);padding:1.55rem 0 1.85rem}
+.visit h2,.diff h2{font-size:1.25rem;margin:0 0 1rem;letter-spacing:-.025em}
+.footer{font-size:.875rem;color:var(--muted);padding:1.25rem 0 1.65rem}
+.footer span{padding:0 .3rem}
+@media(max-width:760px){.masthead{min-height:3.65rem}.hero{grid-template-columns:minmax(0,1fr);gap:1.35rem;padding-block:1.85rem 1.8rem}.enter{width:100%;min-height:3.15rem}.lede{margin:.9rem 0 1.2rem}.access-note{text-align:center}.scene img{border-radius:.75rem}.visit{padding:1.2rem 0 1.4rem}}
+@media(min-width:500px) and (max-width:760px){.enter{width:auto}.access-note{text-align:left}}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem 2rem;margin:0;padding:0;list-style:none}
+.steps li{min-width:0;border-top:1px solid var(--line);padding-top:.9rem}
+.step-no{font-size:.875rem;font-variant-numeric:tabular-nums;color:var(--amber);letter-spacing:.06em}
+.steps h3,.diff-list h3{font-size:1.05rem;margin:.35rem 0 .25rem}
+.steps p,.diff-list p,.questions details p{margin:0;color:var(--muted);line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
+
+/* 차별점 */
+.diff{padding:1.55rem 0 1.85rem;border-bottom:1px solid var(--line)}
+.diff-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:0;padding:0;list-style:none}
+.diff-list li{min-width:0;background:#132530;border:1px solid var(--line);border-radius:.8rem;padding:1rem 1.1rem 1.1rem}
+.diff-list h3{margin-top:0;color:var(--amber)}
+
+.questions{padding:1.7rem 0 1.85rem;max-width:50rem}
+.questions h2{font-size:1.25rem;margin:0 0 .9rem}
+.questions details{border-top:1px solid var(--line)}
+.questions details:last-of-type{border-bottom:1px solid var(--line)}
+.questions summary{cursor:pointer;padding:.8rem 0;font-size:1rem;line-height:1.5;font-weight:680}
+.questions details p{padding:0 0 .85rem 1.1rem}
+.questions summary:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+.questions .enter{margin-top:1.15rem}
+@media(max-width:760px){.steps,.diff-list{grid-template-columns:minmax(0,1fr);gap:.9rem}.questions{padding-block:1.45rem}.steps li:first-child{border:0;padding-top:0}.diff{padding:1.2rem 0 1.4rem}}
+
+.analytics-privacy { margin-top: 12px; font-size: .9rem; line-height: 1.5; color: inherit; }
+.analytics-privacy summary { cursor: pointer; width: fit-content; min-height: 36px; padding-block: 7px; text-decoration: underline; text-underline-offset: 3px; }
+.analytics-privacy .analytics-picks { display: flex; flex-wrap: wrap; gap: 8px; }
+.analytics-privacy button, .analytics-notice button { font: inherit; color: inherit; background: transparent; border: 1px solid currentColor; border-radius: 8px; min-height: 44px; padding: 6px 12px; cursor: pointer; }
+.analytics-privacy button[hidden] { display: none; }
+.analytics-privacy button[aria-pressed="true"] { outline: 1px solid currentColor; }
+.analytics-privacy:not([open]) > .analytics-preferences { display: none; }
+.analytics-privacy summary:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; }
+.analytics-preferences { max-width: 37rem; margin-top: .25rem; padding: .75rem 1rem; border: 1px solid var(--line); border-radius: .65rem; }
+.analytics-preferences > p { margin: 0 0 .6rem; }
+.analytics-preferences > p:last-child { margin: .5rem 0 0; }
+
+/* 처음 방문 때 한 번만 보이는 통계 안내 */
+.analytics-notice { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); width: min(100% - 32px, 40rem); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem 1rem; padding: .75rem 1rem; background: #0a141bf2; color: var(--ink); border: 1px solid var(--line); border-radius: .8rem; box-shadow: 0 .6rem 2rem #0008; font-size: .9rem; line-height: 1.5; z-index: 10; }
+.analytics-notice[hidden] { display: none; }
+.analytics-notice p { margin: 0; flex: 1 1 16rem; color: var(--muted); }
+.analytics-notice-picks { display: flex; gap: 8px; }
+.analytics-notice #analyticsNoticeOk { background: var(--amber); color: #25170e; border-color: var(--amber); font-weight: 700; }
