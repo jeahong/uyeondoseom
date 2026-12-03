@@ -62,3 +62,10 @@ h1{font-size:clamp(2rem,3.45vw,3.45rem);font-weight:780;letter-spacing:-.055em;l
 .analytics-notice p { margin: 0; flex: 1 1 16rem; color: var(--muted); }
 .analytics-notice-picks { display: flex; gap: 8px; }
 .analytics-notice #analyticsNoticeOk { background: var(--amber); color: #25170e; border-color: var(--amber); font-weight: 700; }
+
+.survey{display:inline-flex;justify-content:center;align-items:center;margin-left:.6rem;min-height:3.3rem;padding:.8rem 1.25rem;border:1.5px solid var(--amber);border-radius:.7rem;color:var(--amber);font-size:1.05rem;font-weight:700;text-decoration:none}
+.survey[hidden]{display:none}
+.survey:hover{background:#ff954318}
+.survey:focus-visible{outline:3px solid #fff7d1;outline-offset:4px}
+@media(max-width:760px){.survey{width:100%;margin:.6rem 0 0;min-height:3.15rem}}
+@media(min-width:500px) and (max-width:760px){.survey{width:auto;margin:0 0 0 .6rem}}

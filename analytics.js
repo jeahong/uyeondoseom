@@ -88,7 +88,7 @@
   }
 
   // 구글 폼 응답용 링크를 아래 따옴표 안에 붙여넣으면 설문 버튼이 나타나요.
-  const SURVEY_URL = '여기에_구글폼_응답용_링크';
+  const SURVEY_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSdtoqoRa282NLvhrRNYkUYMrWVkXMwwVbVQSnGNKp-SUSUBSQ/viewform';
   if (SURVEY_URL.startsWith('https://')) {
     for (const link of document.querySelectorAll('a.survey')) {
       link.href = SURVEY_URL;
