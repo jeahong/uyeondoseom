@@ -86,4 +86,14 @@
   for (const link of document.querySelectorAll('a.enter')) {
     link.addEventListener('click', () => record('camp_cta_click', { position: link.closest('.questions') ? 'bottom' : 'top' }));
   }
+
+  // 구글 폼 응답용 링크를 아래 따옴표 안에 붙여넣으면 설문 버튼이 나타나요.
+  const SURVEY_URL = '여기에_구글폼_응답용_링크';
+  if (SURVEY_URL.startsWith('https://')) {
+    for (const link of document.querySelectorAll('a.survey')) {
+      link.href = SURVEY_URL;
+      link.hidden = false;
+      link.addEventListener('click', () => record('survey_click', { position: link.closest('.questions') ? 'bottom' : 'top' }));
+    }
+  }
 })();
